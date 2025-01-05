@@ -58,3 +58,5 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 6. **Gestión del código fuente e integración continua**:
    - El código se gestiona en el repositorio GitHub: `TeachMe-CloudUS/teachme-auth-service`, con una estructura de ramas basada en GitFlow  (master, hotfix, release, develop y feature).
    - Se utiliza **GitHub Actions** para integración continua, configurado en `.github/workflows` con los archivos `docker-deploy.yml` y `testing.yml`.
+
+7. **
