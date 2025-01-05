@@ -73,15 +73,15 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 ### Evidencias características avanzadas:
 
 1. **Frontend con rutas y navegación**:
-En el proyecto de frontend, en el archivo situado en la dirección `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `/login` que te redirige al login y `/signup` que te redirige al sign up.
+   - En el proyecto de frontend, en el archivo situado en la dirección `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `/login` que te redirige al login y `/signup` que te redirige al sign up.
 ![rutas frontend](https://github.com/user-attachments/assets/edd5207c-1f84-41df-b82d-9d4c0290cad3)
 
 2. **Pruebas de interfaz de usuario**:
-Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Auth.test.ts`.
+   - Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Auth.test.ts`.
 ![test de frontend](https://github.com/user-attachments/assets/d2593a93-c3d7-4777-8c2c-4e567f7d5900)
 
 3. **Swagger**:
-Se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `src/main/java/us/cloud/teachme/auth_service/config/OpenApiConfig.java`. Además, para que registre las diferentes APIs, se añade al `AuthController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
+   - Se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `src/main/java/us/cloud/teachme/auth_service/config/OpenApiConfig.java`. Además, para que registre las diferentes APIs, se añade al `AuthController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
 
 En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
 <AÑADIR IMAGEN>
