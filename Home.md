@@ -68,6 +68,7 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
    - Todas las pruebas realizadas se pueden encontrar en:
 `src/test/java/us/cloud/teachme/auth_service/controller/AuthControllerTest.java`
 `src/test/java/us/cloud/teachme/auth_service/controller/UserControllerTest.java`
+![test backend](https://github.com/user-attachments/assets/8eb79a5a-bafa-43c8-96e7-b13e9b47d6a0)
 
 ### Evidencias características avanzadas:
 
