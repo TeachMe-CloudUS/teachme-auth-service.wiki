@@ -38,7 +38,7 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 ### Extras de la aplicación:
 - **Frontend común**: Desarrollo de un frontend unificado para facilitar la interacción de los usuarios.
 
-### Detalles adicionales:
+### Evidencias características básicas:
 1. **Frontend**:
    - Debe tener un frontend que permita realizar todas las operaciones de la API. Esto se evidencia en el video de demostración.
 
@@ -58,5 +58,24 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 6. **Gestión del código fuente e integración continua**:
    - El código se gestiona en el repositorio GitHub: `TeachMe-CloudUS/teachme-auth-service`, con una estructura de ramas basada en GitFlow  (master, hotfix, release, develop y feature).
    - Se utiliza **GitHub Actions** para integración continua, configurado en `.github/workflows` con los archivos `docker-deploy.yml` y `testing.yml`.
+![Workflows](https://github.com/user-attachments/assets/3077fa94-5e64-4833-9087-f1abf4b4c424)
 
-7. **
+7. **Imagen Docker del proyecto**:
+   - Se puede encontrar un archivo Dockerfile en la raíz del proyecto. Este es un archivo de texto plano con un conjunto de instrucciones que Docker utiliza para construir una imagen.
+![Dockerfile Image](https://github.com/user-attachments/assets/93ac84e9-f2b4-4df6-9d47-661a2fd3b513)
+
+8. **Pruebas de componente**:
+   - Todas las pruebas realizadas se pueden encontrar en:
+`src/test/java/us/cloud/teachme/auth_service/controller/AuthControllerTest.java`
+`src/test/java/us/cloud/teachme/auth_service/controller/UserControllerTest.java`
+
+### Evidencias características avanzadas:
+
+1. **Frontend con rutas y navegación**:
+En el proyecto de frontend, en el archivo situado en la dirección `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `/login` que te redirige al login y `/signup` que te redirige al sign up.
+![rutas frontend](https://github.com/user-attachments/assets/edd5207c-1f84-41df-b82d-9d4c0290cad3)
+
+2. **Pruebas de interfaz de usuario**:
+Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Auth.test.ts`.
+![test de frontend](https://github.com/user-attachments/assets/d2593a93-c3d7-4777-8c2c-4e567f7d5900)
+
