@@ -34,5 +34,9 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 - **Autenticación segura**: Uso de JWT para garantizar la seguridad y la verificación de los tokens.
 - **Consumo de APIs externas**: Se integra el servicio de envío de correos mediante SendGrid.
 - **Documentación API**: Uso de Swagger (OpenAPI) para proporcionar una documentación detallada de todas las operaciones disponibles.
+
 ### Extras de la aplicación:
 - **Frontend común**: Desarrollo de un frontend unificado para facilitar la interacción de los usuarios.
+
+### Detalles adicionales:
+1- 
