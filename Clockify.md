@@ -1,0 +1,1 @@
+En el siguiente documento, generado a partir de los registros de Clockify, se presentan las horas dedicadas al desarrollo del proyecto, detallando las principales actividades realizadas y el tiempo invertido en cada una de ellas:
