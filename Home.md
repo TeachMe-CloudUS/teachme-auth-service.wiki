@@ -13,7 +13,7 @@ Funciones principales del Auth-Service:
 
 El microservicio **Authentication-Service** incluye todas las funcionalidades necesarias para garantizar una experiencia segura y eficiente. A continuación, se describen los niveles de acabado alcanzados:
 
-###Funcionalidades básicas:
+### Funcionalidades básicas:
 
 Se ha implementado un sistema **CRUD** completo, que permite gestionar la autenticación de los usuarios de manera eficiente:
 - **GET**: Permite consultar a las personas autenticadas en la aplicación, así como obtener una persona específica mediante su identificador.
@@ -21,7 +21,7 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 - **UPDATE**: Permite actualizar a un usuario existente, ya sea para actualizar password.
 - **DELETE**: Permite realizar la eliminación de un usuario.
 
-###Características básicas:
+### Características básicas:
 - Implementación de la API REST con validaciones para todas las operaciones.
 - Creación de contenedores Docker y despliegue en entornos productivos.
 - Pruebas unitarias y de integración que aseguran la correcta operación de cada componente.
@@ -30,9 +30,9 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 - Integración continua configurada mediante GitHub Actions para automatizar pruebas y despliegues.
 - Health Check configurado para monitorizar el estado del servicio.
 
-###Características avanzadas:
+### Características avanzadas:
 - **Autenticación segura**: Uso de JWT para garantizar la seguridad y la verificación de los tokens.
 - **Consumo de APIs externas**: Se integra el servicio de envío de correos mediante SendGrid.
 - **Documentación API**: Uso de Swagger (OpenAPI) para proporcionar una documentación detallada de todas las operaciones disponibles.
-###Extras de la aplicación:
+### Extras de la aplicación:
 - **Frontend común**: Desarrollo de un frontend unificado para facilitar la interacción de los usuarios.
