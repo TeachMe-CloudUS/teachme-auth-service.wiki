@@ -40,12 +40,13 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 
 ### Detalles adicionales:
 1. **Frontend**:
-- Debe tener un frontend que permita realizar todas las operaciones de la API. Esto se evidencia en el video de demostración.
+   - Debe tener un frontend que permita realizar todas las operaciones de la API. Esto se evidencia en el video de demostración.
 2. **Despliegue en la nube**:
-- El microservicio a sido desplegado en **Azure Kubernete**, debido a su rendimiento óptimo, escalabilidad y seguridad.
+   - El microservicio a sido desplegado en **Azure Kubernete**, debido a su rendimiento óptimo, escalabilidad y seguridad.
 3. **Documentación de API**:
    - Se utiliza Swagger para documentar todas las operaciones de la API, incluyendo peticiones y respuestas.
 4. **Persistencia**:
    - Se ha utilizado MongoDB Atlas como base de datos no SQL.
 ![MongoDB Atlas](https://github.com/user-attachments/assets/a9da0e5e-f082-4480-af36-84f69e26a384)
-5. **
+5. **Validación de datos**:
+   - Para la validación los datos de un usuario, se a creado una clase llamada `UserValidator.java`, ubicado en `src\main\java\us\cloud\teachme\auth_service\model\UserValidator.java`, en esta se define el método `validate(@NonNull Object target, @NonNull Errors errors)` que es el encargado de comprobar si el email es válido.
