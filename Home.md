@@ -84,5 +84,4 @@ Las pruebas de interfaz de usuario se han realizado mediante la herramienta Sele
 Se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `src/main/java/us/cloud/teachme/auth_service/config/OpenApiConfig.java`. Además, para que registre las diferentes APIs, se añade al `AuthController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
 
 En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
-
-<img width="730" alt="image" src="https://github.com/user-attachments/assets/c2a4d497-8a00-44c7-a647-93d2c9c298f9" />
+<AÑADIR IMAGEN>
