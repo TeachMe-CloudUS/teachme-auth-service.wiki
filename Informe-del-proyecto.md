@@ -135,5 +135,4 @@ _Microservicio implementado en este repositorio:_ Consultar más información so
 El microservicio de Foro se encarga de gestionar los foros de cada curso en el que los usuarios pueden participar dejando sus mensajes o comentarios sobre los mismos. Tiene como objetivo principal ejecutar el papel de canal de comunicación entre los usuarios para resolver dudas o hacer comentarios de cualquier tipo sobre el curso.
 
 **3.7 API-gateway (Juan Antonio Garcia Ruiz)**
-
 EL API-gateway se encarga de dirigir las peticiones a los diferentes microservicios. Su objetivo principal es la de funcionar como enrutador de peticiones, implementando algunas características adicionales como: throtling para limitar el uso de la aplicación, Patrón circuit breaker para la comunicación con los diferentes microservicios y autenticación y validación de los JWT.
