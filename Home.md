@@ -83,4 +83,4 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 3. **Swagger**:
    - Se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `src/main/java/us/cloud/teachme/auth_service/config/OpenApiConfig.java`. Además, para que registre las diferentes APIs, se añade al `AuthController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
 En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
-<AÑADIR IMAGEN>
+![imagen](https://github.com/user-attachments/assets/447c1a53-d05c-4475-9fe8-cd0a1ff067d8)
