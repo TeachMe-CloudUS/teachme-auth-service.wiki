@@ -11,6 +11,8 @@ Funciones principales del Auth-Service:
 
 ## Nivel de acabado y evidencias
 
+Pretendemos optar al nivel 10.
+
 El microservicio **Authentication-Service** incluye todas las funcionalidades necesarias para garantizar una experiencia segura y eficiente. A continuación, se describen los niveles de acabado alcanzados:
 
 ### Funcionalidades básicas:
