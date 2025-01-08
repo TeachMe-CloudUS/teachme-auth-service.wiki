@@ -62,5 +62,5 @@ Se ha implementado un sistema **CRUD** completo, que permite gestionar la autent
 | Throttling                      | [RateLimiterConfig (API Gateway)](https://github.com/TeachMe-CloudUS/teachme-api-gateway/blob/master/src/main/java/us/cloud/teachme/gateway/config/RateLimiterConfig.java)                                                                                                                                                                                       |
 
 **Swagger**:
-   - Se utiliza una librería que genera automaticamente la documentación. Además, se puede ver en un Swagger interno dentro del microservicio o desde la página web en `Swagger Doc`.
+   - Se utiliza una librería que genera automaticamente la documentación. Además, se puede ver en un Swagger interno dentro del microservicio (`/swagger-ui/index.html`) o desde la página web en el boton `Swagger Doc` de la página principal.
 ![imagen](https://github.com/user-attachments/assets/447c1a53-d05c-4475-9fe8-cd0a1ff067d8)
