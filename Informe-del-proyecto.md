@@ -117,6 +117,8 @@ Gracias a la integración de WebClient, Kafka, Docker y Kubernetes, la infraestr
 **3.1 Authentication-service (José María Contreras-Cervantes y Juan Antonio García)**  
 El microservicio Authentication-Service es el encargado de gestionar la autenticación y autorización de los usuarios dentro de la plataforma TeachMe. Su principal función es garantizar la seguridad en el acceso a los recursos y servicios de la aplicación, proporcionando mecanismos de autenticación basados en tokens. Además, este servicio centraliza la gestión de roles y permisos para los diferentes tipos de usuarios, asegurando una experiencia de usuario segura y fluida.
 
+_Microservicio implementado en este repositorio:_ Consultar más información sobre el mismo en el apartado "Home" de la Wiki.
+
 **3.2 Student-service (Rami Nakkar y Esdrick Rebolledo)**  
 El microservicio de Student se encarga de gestionar la información de los estudiantes dentro de la plataforma TeachMe. Su principal función es permitir la administración de datos personales, preferencias de perfil, entre otros. Este servicio proporciona operaciones como la creación de nuevos estudiantes, actualización de información, consulta y eliminación de registros. Además, integra funcionalidades adicionales como caché para optimizar la recuperación de datos y la publicación de eventos para reflejar cambios relevantes en toda la aplicación. Su diseño asegura una experiencia eficiente y personalizada para cada usuario, alineándose con los objetivos generales de la plataforma.
 
@@ -127,9 +129,7 @@ El microservicio de cursos se encarga de gestionar los cursos disponibles en la 
 El microservicio de Certification se encarga de generar y gestionar los certificados de los estudiantes que completan un curso en la plataforma TeachMe. Su principal función es certificar a los estudiantes por medio de la generación de un certificado en formato PDF, que se almacena de manera persistente en la base de datos a través de una URL. Este servicio incluye varias operaciones como la certificación de un estudiante, la recuperación de certificados previos y la eliminación de certificados en caso de ser necesario. Además, el servicio ofrece mecanismos de validación y control para asegurar que el proceso de certificación se realice correctamente.
 
 **3.5 Rating-service (Daniel Molina y Lucía Pérez)**  
-El microservicio de Rating se encarga de gestionar las valoraciones que los usuarios pueden dejar sobre los cursos que han completado en la plataforma. Su principal función es permitir a los usuarios calificar los cursos con una puntuación y añadir un comentario. Estos datos son utilizados para generar un promedio de valoración para cada curso, lo cual ayuda a otros usuarios a tomar decisiones informadas al elegir qué curso realizar.  
-  
-_Microservicio implementado en este repositorio:_ Consultar más información sobre el mismo en el apartado "Home" de la Wiki.
+El microservicio de Rating se encarga de gestionar las valoraciones que los usuarios pueden dejar sobre los cursos que han completado en la plataforma. Su principal función es permitir a los usuarios calificar los cursos con una puntuación y añadir un comentario. Estos datos son utilizados para generar un promedio de valoración para cada curso, lo cual ayuda a otros usuarios a tomar decisiones informadas al elegir qué curso realizar.
 
 **3.6 Forum-service (Marta Reyes)**  
 El microservicio de Foro se encarga de gestionar los foros de cada curso en el que los usuarios pueden participar dejando sus mensajes o comentarios sobre los mismos. Tiene como objetivo principal ejecutar el papel de canal de comunicación entre los usuarios para resolver dudas o hacer comentarios de cualquier tipo sobre el curso.
