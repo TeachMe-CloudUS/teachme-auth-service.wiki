@@ -83,7 +83,7 @@ El frontend interactúa con el backend a través de solicitudes API, garantizand
 **Despliegue y comunicación**
 
 Para asegurar la comunicación eficiente entre los microservicios, se han implementado WebClient y Apache Kafka, combinando un enfoque híbrido que abarca tanto comunicación síncrona como asíncrona.
-### Comunicación Síncrona con WebClient
+##### Comunicación Síncrona con WebClient
 
 WebClient, una herramienta ligera y flexible para realizar solicitudes HTTP, permite que los microservicios interactúen directamente mediante peticiones y respuestas. Esto asegura la transferencia confiable de datos y una integración consistente entre servicios. Por ejemplo, cuando un usuario completa un curso y se genera una valoración, el Rating-service realiza una solicitud directa mediante WebClient al servicio correspondiente para obtener o registrar la información necesaria. Este enfoque asegura que las operaciones se ejecuten de manera ordenada y predecible, facilitando la consistencia de datos en tiempo real.
 ### Comunicación Asíncrona con Apache Kafka
